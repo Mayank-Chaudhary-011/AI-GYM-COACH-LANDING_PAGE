@@ -5,19 +5,33 @@
 
 /* ── TOKENS ── */
 :root {
-  --bg: #0a0a0a;
-  --surface: #111111;
-  --border: rgba(255, 255, 255, 0.07);
-  --amber: #f5a623;
-  --amber-dim: #b97a18;
-  --amber-glow: rgba(245, 166, 35, 0.18);
-  --cyan: #00d4ff;
-  --cyan-glow: rgba(0, 212, 255, 0.15);
-  --text: #e8e8e8;
-  --muted: #666;
+  /* Base Colors */
+  --bg: #05060a; /* Deep midnight black */
+  --surface: #0d1117; /* Slightly lighter card background */
+  --border: rgba(255, 255, 255, 0.08);
+
+  /* Primary Accent — Electric Violet */
+  --amber: #8b5cf6; /* Main accent (violet) */
+  --amber-dim: #6d28d9;
+  --amber-glow: rgba(139, 92, 246, 0.22);
+
+  /* Secondary Accent — Neon Cyan */
+  --cyan: #06b6d4;
+  --cyan-glow: rgba(6, 182, 212, 0.18);
+
+  /* Optional Third Accent — Hot Pink */
+  --pink: #ec4899;
+  --pink-glow: rgba(236, 72, 153, 0.18);
+
+  /* Text */
+  --text: #f8fafc; /* Bright soft white */
+  --muted: #94a3b8; /* Slate gray */
+
+  /* Typography */
   --font-display: "Instrument Serif", serif;
-  --font-body: "Ubuntu", monospace;
   --font-body: "Averta", sans-serif;
+
+  /* Layout */
   --radius: 0px;
   --max-w: 1200px;
 }
